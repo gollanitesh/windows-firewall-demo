@@ -1,0 +1,39 @@
+Rule Name: Allow SSH Port 22
+----------------------------------------------------------------------
+Enabled: Yes
+Direction: In
+Profiles: Domain,Private,Public
+Grouping:
+LocalIP: Any
+RemoteIP: Any
+Protocol: TCP
+LocalPort: 22
+RemotePort: Any
+Edge traversal: No
+Action: Allow
+
+Rule Name: Core Networking - Multicast Listener Done (ICMPv6-In)
+----------------------------------------------------------------------
+Enabled: Yes
+Direction: In
+Profiles: Any
+LocalIP: Any
+RemoteIP: Any
+Protocol: ICMPv6
+LocalPort: Any
+RemotePort: Any
+Edge traversal: No
+Action: Allow
+
+Rule Name: Core Networking - Echo Request (ICMPv4-In)
+----------------------------------------------------------------------
+Enabled: Yes
+Direction: In
+Profiles: Any
+LocalIP: Any
+RemoteIP: Any
+Protocol: ICMPv4
+LocalPort: Any
+RemotePort: Any
+Edge traversal: No
+Action: Allow
